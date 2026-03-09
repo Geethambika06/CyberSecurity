@@ -1,0 +1,67 @@
+2025-12-15T15:00:57.089Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="vmware-authd.exe"] Log for vmauthd pid=4112 version=25.0.0 build=24995812 option=Release
+2025-12-15T15:00:57.089Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="vmware-authd.exe"] The host is x86_64.
+2025-12-15T15:00:57.089Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="vmware-authd.exe"] Host codepage=windows-1252 encoding=windows-1252
+2025-12-15T15:00:57.089Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="vmware-authd.exe"] Host is Windows 8, 64-bit (Build 22631)
+2025-12-15T15:00:57.089Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="vmware-authd.exe"] Host offset from UTC is -05:30.
+2025-12-15T15:00:56.953Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] DictionaryLoad: Cannot open file "C:\Windows\system32\config\systemprofile\AppData\Roaming\VMware\config.ini": The system cannot find the file specified.
+2025-12-15T15:00:56.953Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] [msg.dictionary.load.openFailed] Cannot open file "C:\Windows\system32\config\systemprofile\AppData\Roaming\VMware\config.ini": The system cannot find the file specified.
+2025-12-15T15:00:56.953Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] PREF Optional preferences file not found at C:\Windows\system32\config\systemprofile\AppData\Roaming\VMware\config.ini. Using default values.
+2025-12-15T15:00:56.988Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] DictionaryLoad: Cannot open file "C:\Windows\system32\config\systemprofile\AppData\Roaming\VMware\preferences.ini": The system cannot find the file specified.
+2025-12-15T15:00:56.988Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] [msg.dictionary.load.openFailed] Cannot open file "C:\Windows\system32\config\systemprofile\AppData\Roaming\VMware\preferences.ini": The system cannot find the file specified.
+2025-12-15T15:00:56.988Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] PREF Optional preferences file not found at C:\Windows\system32\config\systemprofile\AppData\Roaming\VMware\preferences.ini. Using default values.
+2025-12-15T15:00:57.044Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: OpenSSL using default provider
+2025-12-15T15:00:57.050Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: Client usage
+2025-12-15T15:00:57.050Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: protocol list tls1.2,tls1.3
+2025-12-15T15:00:57.050Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: protocol min 0x303 max 0x304
+2025-12-15T15:00:57.050Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: protocol list tls1.2,tls1.3 (openssl flags 0x16000000)
+2025-12-15T15:00:57.050Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: cipher list ECDHE+AESGCM:RSA+AESGCM:ECDHE+AES:RSA+AES
+2025-12-15T15:00:57.050Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: cipher suites TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384
+2025-12-15T15:00:57.050Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: curves list prime256v1:secp384r1:secp521r1
+2025-12-15T15:00:57.051Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: Server usage
+2025-12-15T15:00:57.051Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: protocol list tls1.2,tls1.3
+2025-12-15T15:00:57.051Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: protocol min 0x303 max 0x304
+2025-12-15T15:00:57.051Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: protocol list tls1.2,tls1.3 (openssl flags 0x16000000)
+2025-12-15T15:00:57.051Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: cipher list ECDHE+AESGCM:RSA+AESGCM:ECDHE+AES:RSA+AES
+2025-12-15T15:00:57.051Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: cipher suites TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384
+2025-12-15T15:00:57.051Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] lib/ssl: curves list prime256v1:secp384r1:secp521r1
+2025-12-15T15:00:57.053Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] LOCALE windows-1252 -> NULL User=4009 System=409
+2025-12-15T15:00:57.053Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4360"] Msg_SetLocaleEx: HostLocale=windows-1252 UserLocale=NULL
+2025-12-15T15:00:57.097Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="vmware-authd.exe"] VMAuthdRunService: WSCSetApplicationCategory succeeded: 0x80000000
+2025-12-15T15:00:57.119Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-4656"] Service Started.
+2025-12-16T04:41:47.214Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Username associated with named pipe: K ANITHA
+2025-12-16T04:41:47.214Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Looking up PID at \\.\pipe\D:\Cybersec\kali-linux-2025.4-vmware-amd64\kali-linux-2025.4-vmware-amd64.vmwarevm\kali-linux-2025.4-vmware-amd64.vmx
+2025-12-16T04:41:47.371Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Username associated with named pipe: K ANITHA
+2025-12-16T04:41:47.371Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Looking up PID at \\.\pipe\D:\Cybersec\kali-linux-2025.4-vmware-amd64\kali-linux-2025.4-vmware-amd64.vmwarevm\kali-linux-2025.4-vmware-amd64.vmx
+2025-12-16T05:08:46.666Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Username associated with named pipe: K ANITHA
+2025-12-16T05:08:46.666Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Allocating a new session
+2025-12-16T05:08:46.666Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CreateLogonSession: spawn with username: K ANITHA
+2025-12-16T05:08:46.666Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"]   (Account is NOT administrator)
+2025-12-16T05:08:49.269Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Process '-s vmx.stdio.keep=TRUE -# "product=1;name=VMware Workstation;version=25.0.0;buildnumber=24995812;licensename=VMware Workstation;licenseversion=17.0;" -@ pipe=\\.\pipe\vmx2d3fd788f9c00d05;msgs=ui D:\Cybersec\kali-linux-2025.4-vmware-amd64\kali-linux-2025.4-vmware-amd64.vmwarevm\kali-linux-2025.4-vmware-amd64.vmx' created with pid 16704
+2025-12-16T05:08:55.871Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Username associated with named pipe: K ANITHA
+2025-12-16T05:08:55.871Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Looking up PID at \\.\pipe\D:\Cybersec\kali-linux-2025.4-vmware-amd64\kali-linux-2025.4-vmware-amd64.vmwarevm\kali-linux-2025.4-vmware-amd64.vmx
+2025-12-16T05:08:55.949Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Found PID 16704, connecting to \\.\pipe\VMWARE\testAutomation-fd.16704
+2025-12-16T05:08:55.952Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Username associated with named pipe: K ANITHA
+2025-12-16T05:08:55.952Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Looking up PID at \\.\pipe\D:\Cybersec\kali-linux-2025.4-vmware-amd64\kali-linux-2025.4-vmware-amd64.vmwarevm\kali-linux-2025.4-vmware-amd64.vmx
+2025-12-16T05:08:55.952Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Found PID 16704, connecting to \\.\pipe\VMWARE\testAutomation-fd.16704
+2025-12-16T05:08:55.958Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Username associated with named pipe: K ANITHA
+2025-12-16T05:08:55.958Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Looking up PID at \\.\pipe\D:\Cybersec\kali-linux-2025.4-vmware-amd64\kali-linux-2025.4-vmware-amd64.vmwarevm\kali-linux-2025.4-vmware-amd64.vmx
+2025-12-16T05:08:58.967Z -WARNING vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: ReadFile failed (code 258 timeout 3000)
+2025-12-16T05:08:58.999Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Username associated with named pipe: K ANITHA
+2025-12-16T05:08:59.001Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Looking up PID at \\.\pipe\D:\Cybersec\kali-linux-2025.4-vmware-amd64\kali-linux-2025.4-vmware-amd64.vmwarevm\kali-linux-2025.4-vmware-amd64.vmx
+2025-12-16T05:08:59.001Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Found PID 16704, connecting to \\.\pipe\VMWARE\testAutomation-fd.16704
+2025-12-22T08:52:48.894Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Username associated with named pipe: K ANITHA
+2025-12-22T08:52:48.909Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Looking up PID at \\.\pipe\D:\Cybersec\kali-linux-2025.4-vmware-amd64\kali-linux-2025.4-vmware-amd64.vmwarevm\kali-linux-2025.4-vmware-amd64.vmx
+2025-12-22T08:52:49.050Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Username associated with named pipe: K ANITHA
+2025-12-22T08:52:49.050Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Looking up PID at \\.\pipe\D:\Cybersec\kali-linux-2025.4-vmware-amd64\kali-linux-2025.4-vmware-amd64.vmwarevm\kali-linux-2025.4-vmware-amd64.vmx
+2025-12-22T09:07:16.555Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Username associated with named pipe: K ANITHA
+2025-12-22T09:07:16.555Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Allocating a new session
+2025-12-22T09:07:16.571Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CreateLogonSession: spawn with username: K ANITHA
+2025-12-22T09:07:16.571Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"]   (Account is NOT administrator)
+2025-12-22T09:07:19.251Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Process '-s vmx.stdio.keep=TRUE -# "product=1;name=VMware Workstation;version=25.0.0;buildnumber=24995812;licensename=VMware Workstation;licenseversion=17.0;" -@ pipe=\\.\pipe\vmx2d3fd788f9c00d05;msgs=ui D:\Cybersec\kali-linux-2025.4-vmware-amd64\kali-linux-2025.4-vmware-amd64.vmwarevm\kali-linux-2025.4-vmware-amd64.vmx' created with pid 27332
+2025-12-22T09:07:29.801Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Username associated with named pipe: K ANITHA
+2025-12-22T09:07:29.817Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Looking up PID at \\.\pipe\D:\Cybersec\kali-linux-2025.4-vmware-amd64\kali-linux-2025.4-vmware-amd64.vmwarevm\kali-linux-2025.4-vmware-amd64.vmx
+2025-12-22T09:07:29.818Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Found PID 27332, connecting to \\.\pipe\VMWARE\testAutomation-fd.27332
+2025-12-24T03:59:52.804Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Username associated with named pipe: K ANITHA
+2025-12-24T03:59:52.804Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Looking up PID at \\.\pipe\D:\Cybersec\kali-linux-2025.4-vmware-amd64\kali-linux-2025.4-vmware-amd64.vmwarevm\kali-linux-2025.4-vmware-amd64.vmx
+2025-12-24T03:59:52.936Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] Username associated with named pipe: K ANITHA
+2025-12-24T03:59:52.936Z -INFO vmware-authd.exe 4112 [ws@4413 threadName="host-5532"] CnxWin32_FindSocket: Looking up PID at \\.\pipe\D:\Cybersec\kali-linux-2025.4-vmware-amd64\kali-linux-2025.4-vmware-amd64.vmwarevm\kali-linux-2025.4-vmware-amd64.vmx
